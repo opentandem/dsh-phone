@@ -26,11 +26,11 @@ You can also open **Plugins → Add plugin** in `dsh web`, enter `dsh-phone`, in
 
    ![The Phone page in dsh web](docs/1-sidebar-entry.png)
 
-2. Scan the code with your phone and open it in the browser.
+2. No OpenTandem app on your phone yet? Scan the code with your camera and install the app (App Store on iPhone and iPad, direct download on Android).
 
    ![The QR code](docs/2-qr.png)
 
-3. Sign in to OpenTandem on the phone and tap **Allow**.
+3. Sign in to the app, tap **Scan** next to your avatar on the **Me** tab, scan the code and tap **Allow**.
 
    ![Allowing the computer on the phone](docs/4-phone-allow.png)
 
@@ -42,7 +42,7 @@ You can also open **Plugins → Add plugin** in `dsh web`, enter `dsh-phone`, in
 
    ![A dsh session on the phone](docs/5-phone-conversation.png)
 
-To connect another account, press **Switch account** on the page. The current connection stays until you tap **Allow** on the phone.
+When already connected, scan the workspace code or sign in to the app with the same email. To connect another account, press **Switch account** and choose the account on the phone. The current connection stays until you tap **Allow** on the phone.
 
 ## What it installs and sends
 
